@@ -1,3 +1,3 @@
 # mycalculator
 
-mycalculator est une calculatrice concu entièrement en langage python ainsi que sa bibliothèque d'interface graphique CustomTkinter. Elle effectue les opérations arithmétiques de base(+, -, *, /).
+mycalculator est une calculatrice conçu entièrement en langage python ainsi que sa bibliothèque d'interface graphique CustomTkinter. Elle effectue les opérations arithmétiques de base(+, -, *, /).
