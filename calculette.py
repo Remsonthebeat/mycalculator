@@ -46,7 +46,7 @@ def effacer_input():
 def nettoyer_ecran():
     entree.delete(0, "end")
 
-timelabel = ctk.CTkLabel(window, width=400, height=50,text="",
+timelabel = ctk.CTkLabel(window, width=400, height=50,text="",text_color = "dark blue",
                      fg_color="white",bg_color="lavender", font=("times new roman",25))
 timelabel.pack(expand = True)
 
